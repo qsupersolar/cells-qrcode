@@ -1,0 +1,237 @@
+{
+ "default_title": "EVE SERIAL NUMBER LIST",
+ "default_subtitle": "GROMAX PRO SOLAR",
+ "base_url": "https://yourname.github.io/battery-qr/",
+ "packs": [
+  {
+   "mac": "00:1A:2B:3C:4D:01",
+   "model": "GROMAX PRO 5K",
+   "date": "2026-12-01",
+   "title": "EVE SERIAL NUMBER LIST",
+   "subtitle": "GROMAX PRO 5K",
+   "cells": [
+    {
+     "no": "1",
+     "sn": "04QCB43837201JG520008012",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "2",
+     "sn": "04QCB43837201JG520005980",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "3",
+     "sn": "04QCB43839101JG540008577",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "4",
+     "sn": "04QCB43839301JG550008502",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "5",
+     "sn": "04QCB43837201JG520006801",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "6",
+     "sn": "04QCB43839001JG530002997",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "7",
+     "sn": "04QCB43849801JG580002112",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "8",
+     "sn": "04QCB43839001JG530001319",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "9",
+     "sn": "04QCB43837201JG520006802",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "10",
+     "sn": "04QCB43839001JG530002998",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "11",
+     "sn": "04QCB43849801JG580002113",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "12",
+     "sn": "04QCB43839001JG530001320",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "13",
+     "sn": "04QCB43837201JG520006803",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "14",
+     "sn": "04QCB43839001JG530002999",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "15",
+     "sn": "04QCB43849801JG580002114",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "16",
+     "sn": "04QCB43839001JG530001321",
+     "note": "3.32V/280Ah"
+    }
+   ],
+   "expect": 16
+  },
+  {
+   "mac": "C2:37:16:72:5D",
+   "model": "GROMAX PRO SOLAR",
+   "date": "2026-12-05",
+   "title": "EVE SERIAL NUMBER LIST",
+   "subtitle": "GROMAX PRO SOLAR",
+   "cells": [
+    {
+     "no": "1",
+     "sn": "04QCB43836601JG4W0002088",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "2",
+     "sn": "04QCB43839001JG530000816",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "3",
+     "sn": "04QCB43836601JG4W0002089",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "4",
+     "sn": "04QCB43839001JG530000817",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "5",
+     "sn": "04QCB43836601JG4W0002090",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "6",
+     "sn": "04QCB43839001JG530000818",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "7",
+     "sn": "04QCB43836601JG4W0002091",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "8",
+     "sn": "04QCB43839001JG530000819",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "9",
+     "sn": "04QCB43836601JG4W0002092",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "10",
+     "sn": "04QCB43839001JG530000545",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "11",
+     "sn": "04QCB43839001JG530001508",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "12",
+     "sn": "04QCB43837201JG530000002",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "13",
+     "sn": "04QCB43839001JG530000815",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "14",
+     "sn": "04QCB43837201JG520005917",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "15",
+     "sn": "04QCB43837201JG520006500",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "16",
+     "sn": "04QCB43837201JG520004663",
+     "note": "3.32V/280Ah"
+    }
+   ],
+   "expect": 16
+  },
+  {
+   "mac": "AA:BB:CC:DD:EE:01",
+   "model": "XX MODEL 8S",
+   "date": "2026-12-10",
+   "title": "EVE SERIAL NUMBER LIST",
+   "subtitle": "XX MODEL 8S",
+   "cells": [
+    {
+     "no": "1",
+     "sn": "04QCB8SAMPLE000000001",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "2",
+     "sn": "04QCB8SAMPLE000000002",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "3",
+     "sn": "04QCB8SAMPLE000000003",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "4",
+     "sn": "04QCB8SAMPLE000000004",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "5",
+     "sn": "04QCB8SAMPLE000000005",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "6",
+     "sn": "04QCB8SAMPLE000000006",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "7",
+     "sn": "04QCB8SAMPLE000000007",
+     "note": "3.32V/280Ah"
+    },
+    {
+     "no": "8",
+     "sn": "04QCB8SAMPLE000000008",
+     "note": "3.32V/280Ah"
+    }
+   ],
+   "expect": 8
+  }
+ ]
+}
