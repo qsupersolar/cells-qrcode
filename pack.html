@@ -1,56 +1,48 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EVE SERIAL NUMBER LIST</title>
 <style>
-  * { box-sizing: border-box; }
-  body{margin:0;padding:10px;font-family:Arial,"Microsoft YaHei",sans-serif;background:#fff;color:#000;}
-  .container{max-width:800px;margin:0 auto;border:2px solid #000;padding:14px;overflow:hidden;}
-  h1{text-align:center;font-size:23px;margin:0;letter-spacing:1px;}
-  h2{text-align:center;font-size:16px;font-weight:normal;margin:8px 0 16px;color:#333;}
-  .mac-box{text-align:center;margin:0 0 14px;padding:8px;border:1px dashed #4CAF50;background:#e8f5e9;font-weight:bold;font-size:14px;word-break:break-all;}
-  .table-wrap{width:100%;}
+  body{margin:0;padding:10px;font-family:Arial,sans-serif;background:#fff;color:#000;}
+  .container{max-width:600px;margin:0 auto;border:2px solid #000;padding:15px;box-sizing:border-box;overflow:hidden;}
+  h1{text-align:center;font-size:22px;margin:0 0 8px 0;line-height:1.25;}
+  h2{text-align:center;font-size:17px;margin:0 0 18px 0;font-weight:normal;color:#333;}
+  .mac-box{text-align:center;margin:0 auto 18px auto;padding:10px;border:1px dashed #4CAF50;background:#e8f5e9;display:block;font-weight:bold;font-size:16px;}
+  .table-wrap{width:100%;overflow-x:auto;}
   table{width:100%;border-collapse:collapse;table-layout:fixed;}
-  th,td{border:1px solid #000;padding:6px 4px;text-align:center;font-size:12px;word-break:break-all;line-height:1.35;}
-  th{background:#f0f0f0;font-size:12px;}
-  td.no{font-weight:bold;}
-  .error{color:red;text-align:center;padding:20px;font-size:13px;}
-  @media print{ @page{margin:0;} body{padding:0;} }
+  th,td{border:1px solid #000;padding:7px 6px;text-align:left;word-break:break-all;font-size:13px;line-height:1.35;}
+  th{background:#f0f0f0;text-align:center;}
+  td:first-child,th:first-child{width:42px;text-align:center;font-weight:bold;}
+  .error{color:red;text-align:center;margin-top:20px;}
+  @media print{@page{margin:0;}}
 </style>
 </head>
 <body>
 <div class="container">
   <h1>EVE SERIAL NUMBER LIST</h1>
   <h2>GROMAX PRO SOLAR</h2>
-  <div class="mac-box" id="macDisplay">加载中…</div>
+  <div class="mac-box" id="macDisplay">加载中...</div>
   <div class="table-wrap">
     <table>
-      <thead><tr><th style="width:11%">NO.</th><th style="width:39%">SERIAL NUMBER</th><th style="width:11%">NO.</th><th style="width:39%">SERIAL NUMBER</th></tr></thead>
-      <tbody id="cellBody"><tr><td colspan="4">加载中…</td></tr></tbody>
+      <thead><tr><th>NO.</th><th>SERIAL NUMBER</th></tr></thead>
+      <tbody id="cellBody"><tr><td colspan="2" class="error">加载中...</td></tr></tbody>
     </table>
   </div>
 </div>
 <script>
-var db={
-"AA:C2:37:16:6D:EC":["04QCB43833401JG7E0001585","04QCB43834501JG6S0006311","04QCB43834701JG6T0000867","04QCB43834701JG6T0001104","04QCB43834701JG6T0001041","04QCB43849701JG640007401","04QCB43834701JG6T0000962","04QCB43834701JG6T0001128","04QCB43834701JG6T0000707","04QCB43834701JG6T0000919","04QCB43834701JG6T0001029","04QCB43834701JG6T0000744","04QCB43849701JG640007194","04QCB43834701JG6T0001119","04QCB43834701JG6T0000617","04QCB43834701JG6T0001152"],
-"AA:C2:37:16:6E:32":["04QCB43836501JG7K0004482","04QCB43834701JG6T0000722","04QCB43834701JG6T0000916","04QCB43836501JG7K0004548","04QCB43834701JG6T0000882","04QCB43834701JG6T0000705","04QCB43834701JG6T0000708","04QCB43830601JG680002539","04QCB43836501JG7K0004508","04QCB43839801JG640007035","04QCB43839801JG640007168","04QCB43849701JG640006957","04QCB43830601JG680002640","04QCB43834701JG6T0001178","04QCB43834701JG6T0000794","04QCB43839801JG640006962"],
-"AA:C2:37:16:71:BF":["04QCB43834701JG6T0001094","04QCB43845701JG620007158","04QCB43834701JG6T0001082","04QCB43834701JG6T0000723","04QCB43830601JG680002543","04QCB43834701JG6T0000895","04QCB43834701JG6T0000641","04QCB43849701JG640006952","04QCB43842701JG710001546","04QCB43834701JG6T0000844","04QCB43834701JG6T0001137","04QCB43834701JG6T0001000","04QCB43834701JG6T0000583","04QCB43834701JG6T0000930","04QCB43834701JG6T0000736","04QCB43834701JG6T0001379"],
-"AA:C2:37:16:1B:C8":["04QCB43849601JG560006649","04QCB43849601JG560005108","04QCB43849601JG560006872","04QCB43849401JG550007012","04QCB43849601JG560006898","04QCB43849601JG570000262","04QCB43849601JG560006951","04QCB43837001JG510001303","04QCB43849601JG560007217","04QCB43849601JG570000223","04QCB43849601JG560005181","04QCB43849601JG560006602","04QCB43849601JG560007157","04QCB43849801JG570000693","04QCB43849401JG550007224","04QCB43849401JG550008420"]
-};
-var mac=new URLSearchParams(location.search).get('id')||'';
-document.getElementById('macDisplay').textContent = mac ? ('BMS: '+mac) : '未提供';
-var b=document.getElementById('cellBody'); b.innerHTML='';
-if(!mac||!db[mac]){
-  b.innerHTML='<tr><td colspan="4" class="error">Invalid ID</td></tr>';
-}else{
-  var c=db[mac], half=Math.ceil(c.length/2);
-  for(var i=0;i<half;i++){
-    var r2=c[i+half]!==undefined?c[i+half]:'';
-    b.innerHTML+='<tr><td class="no">'+(i+1)+'</td><td>'+c[i]+'</td><td class="no">'+(i+half+1)+'</td><td>'+r2+'</td></tr>';
-  }
-}
+  var db={
+    "AA:C2:37:16:6D:EC":["04QCB43833401JG7E0001585","04QCB43834501JG6S0006311","04QCB43834701JG6T0000867","04QCB43834701JG6T0001104","04QCB43834701JG6T0001041","04QCB43849701JG640007401","04QCB43834701JG6T0000962","04QCB43834701JG6T0001128","04QCB43834701JG6T0000707","04QCB43834701JG6T0000919","04QCB43834701JG6T0001029","04QCB43834701JG6T0000744","04QCB43849701JG640007194","04QCB43834701JG6T0001119","04QCB43834701JG6T0000617","04QCB43834701JG6T0001152"],
+    "AA:C2:37:16:6E:32":["04QCB43836501JG7K0004482","04QCB43834701JG6T0000722","04QCB43834701JG6T0000916","04QCB43836501JG7K0004548","04QCB43834701JG6T0000882","04QCB43834701JG6T0000705","04QCB43834701JG6T0000708","04QCB43830601JG680002539","04QCB43836501JG7K0004508","04QCB43839801JG640007035","04QCB43839801JG640007168","04QCB43849701JG640006957","04QCB43830601JG680002640","04QCB43834701JG6T0001178","04QCB43834701JG6T0000794","04QCB43839801JG640006962"],
+    "AA:C2:37:16:71:BF":["04QCB43834701JG6T0001094","04QCB43845701JG620007158","04QCB43834701JG6T0001082","04QCB43834701JG6T0000723","04QCB43830601JG680002543","04QCB43834701JG6T0000895","04QCB43834701JG6T0000641","04QCB43849701JG640006952","04QCB43842701JG710001546","04QCB43834701JG6T0000844","04QCB43834701JG6T0001137","04QCB43834701JG6T0001000","04QCB43834701JG6T0000583","04QCB43834701JG6T0000930","04QCB43834701JG6T0000736","04QCB43834701JG6T0001379"],
+    "AA:C2:37:16:1B:C8":["04QCB43849601JG560006649","04QCB43849601JG560005108","04QCB43849601JG560006872","04QCB43849401JG550007012","04QCB43849601JG560006898","04QCB43849601JG570000262","04QCB43849601JG560006951","04QCB43837001JG510001303","04QCB43849601JG560007217","04QCB43849601JG570000223","04QCB43849601JG560005181","04QCB43849601JG560006602","04QCB43849601JG560007157","04QCB43849801JG570000693","04QCB43849401JG550007224","04QCB43849401JG550008420"]
+  };
+  var m=new URLSearchParams(location.search).get('id')||'';
+  document.getElementById('macDisplay').textContent=m?('BMS: '+m):'未提供';
+  var b=document.getElementById('cellBody');b.innerHTML='';
+  if(!m||!db[m]){b.innerHTML='<tr><td colspan="2" class="error">二维码编号无效，或该批次数据尚未上传。<br>请联系厂家核实。</td></tr>';}
+  else{var c=db[m];for(var i=0;i<c.length;i++){b.innerHTML+='<tr><td>'+(i+1)+'</td><td>'+c[i]+'</td></tr>';}}
 </script>
 </body>
 </html>
